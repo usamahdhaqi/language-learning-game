@@ -1,7 +1,7 @@
 # 📚 Language Learning Game
 
-![GitHub stars](https://img.shields.io/github/stars/your-username/language-learning-game?style=social)
-![License](https://img.shields.io/github/license/your-username/language-learning-game)
+![GitHub stars](https://img.shields.io/github/stars/usamahdhaqi/language-learning-game?style=social)
+![License](https://img.shields.io/github/license/usamahdhaqi/language-learning-game)
 ![React](https://img.shields.io/badge/React-18.2.0-61DAFB?logo=react)
 ![npm](https://img.shields.io/badge/npm-v9.6.7-CB3837?logo=npm)
 
@@ -49,7 +49,7 @@ It features a modern, minimalist, and aesthetic design using the following color
 
 ```bash
 # clone repository
-git clone https://github.com/your-username/language-learning-game.git
+git clone https://github.com/usamahdhaqi/language-learning-game.git
 
 cd language-learning-game
 
